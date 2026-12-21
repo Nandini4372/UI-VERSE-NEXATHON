@@ -88,6 +88,7 @@ UI-VERSE NEXATHON/
 
 
 *(Exported an `assets/` folder from a builder? Drop it inside `ui_verse_nexathon/static/assets/` and load it via `{% static 'assets/filename' %}`.)*
+
 2. **🌐 CDNs Are Welcome** — Tailwind CDN, Bootstrap CDN, Google Fonts, and icon packs work out of the box.
 
 3. **🛡️ Escape `{{ }}` Braces** — If an external tool outputs double curly braces `{{ ... }}` in plain text or JS, wrap that block in `{% verbatim %} ... {% endverbatim %}` to prevent Django template errors.
