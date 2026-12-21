@@ -174,7 +174,7 @@ Visit **`http://127.0.0.1:8000/`** in your browser to inspect all 5 pages.
 
 > **⏰ Deadline:** `[Date & Time, e.g., Sunday, 6:00 PM IST]`
 
-1. **Create Your Repo:** Click **Use this template** (or **Fork**) on [`UI-VERSE-NEXATHON`](https://github.com/Nandini4372/UI-VERSE-NEXATHON) and set visibility to **Public**.
+1. **Create Your Repo:** **Fork** on [`UI-VERSE-NEXATHON`](https://github.com/Nandini4372/UI-VERSE-NEXATHON) and set visibility to **Public**.
 2. **Push Your Design:** Commit all updated templates, `static/` files, and your filled-out `README.md` before the deadline.
 3. **Submit Officially:** Paste your **Public GitHub Repository URL** into the form: **`[Insert Google Form / Tally Link Here]`**
 
