@@ -113,6 +113,61 @@ Visit **`http://127.0.0.1:8000/`** to inspect all 5 pages in your browser.
 
 > **ℹ️ Note:** `DEBUG = True` is intentionally enabled for local testing and judging. Do not deploy this starter live without setting `DEBUG = False`.
 
+(OR)
+
+## 🚀 Preview Locally *(Optional)*
+
+Open your terminal inside the root `UI-VERSE NEXATHON/` folder and set up a virtual environment (`.venv`):
+
+**1. Create `.venv`**
+```bash
+python -m venv .venv
+
+```
+
+*(If `python` isn't found on Windows, use `py -m venv .venv`.)*
+
+**2. Activate `.venv`**
+
+* **Windows (PowerShell):**
+```powershell
+.\.venv\Scripts\Activate.ps1
+
+```
+
+
+* **Windows (CMD):**
+```cmd
+.venv\Scripts\activate.bat
+
+```
+
+
+* **Git Bash / macOS / Linux:**
+```bash
+source .venv/Scripts/activate
+# (Use `source .venv/bin/activate` on macOS / Linux)
+
+```
+
+
+
+**3. Install Django & Run the Server**
+
+```bash
+pip install django
+cd ui_verse_nexathon
+python manage.py runserver
+
+```
+
+Visit **`http://127.0.0.1:8000/`** in your browser to inspect all 5 pages.
+
+> **ℹ️ Note:** `DEBUG = True` is intentionally enabled for local testing and judging. Do not deploy this starter live without setting `DEBUG = False`. Also make sure `.venv/` is **never** pushed to GitHub (keep it in `.gitignore`).
+
+```
+
+```
 ---
 
 ## 📩 Formal Submission Guide
