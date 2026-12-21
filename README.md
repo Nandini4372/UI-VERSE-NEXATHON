@@ -21,7 +21,6 @@ Your mission is simple: **re-imagine and rebuild all 5 starter pages** with a co
 | ✨ What Matters | 🚫 What You Don't Need |
 | :--- | :--- |
 | Modern UI/UX, typography & visual hierarchy | Backend logic, databases, or APIs |
-| Responsive layout (Desktop + Mobile) | Modifying `views.py`, `urls.py`, or `settings.py` |
 | Clean asset wiring inside `static/` | Heavy frameworks requiring build steps |
 
 ---
