@@ -3,16 +3,16 @@ from django.http import HttpResponse
 
 # Create your views here.
 def home(request):
-    return render(request, "home.html", {"name": "UI VERSE NEXATHON- HOME PAGE"})
+    return render(request, "home.html")
 
 def about(request):
-    return render(request, "about.html", {"about": "UI VERSE NEXATHON- ABOUT PAGE"})
+    return render(request, "about.html")
 
 def contact(request):
-    return render(request, "contact.html", {"contact": "UI VERSE NEXATHON- CONTACT PAGE"})
+    return render(request, "contact.html")
 
 def services(request):
-    return render(request, "services.html", {"services": "UI VERSE NEXATHON- SERVICES PAGE"})
+    return render(request, "services.html")
 
 def products(request):
-    return render(request, "products.html", {"products": "UI VERSE NEXATHON- PRODUCTS PAGE"})
+    return render(request, "products.html")
